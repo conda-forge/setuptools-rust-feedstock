@@ -1,12 +1,12 @@
-{% set version = "1.13.0" %}
+{% set version = "1.14.0" %}
 
 package:
   name: setuptools-rust
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/s/setuptools-rust/setuptools_rust-{{ version }}.tar.gz
-  sha256: f2afcf4baeee689910ce49cfa8aad4e08cce72f417449bcc32891b8664fdc726
+  url: https://files.pythonhosted.org/packages/source/s/setuptools-rust/setuptools_rust-{{ version }}.tar.gz
+  sha256: 506bcfa4431dfdc864b669e254c5573e309adce30802b2c41a736804d0450135
 
 build:
   noarch: python
